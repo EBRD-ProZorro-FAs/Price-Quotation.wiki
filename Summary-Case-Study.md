@@ -1,6 +1,6 @@
 |  Project name       | Location                             | Beneficiary             | Project dates |
 | ------------------- | ------------------------------------ | ----------------------- |-------------- |
-| Assistance with piloting Framework Agreements -<br/> ProZorro system Price Quotation | Ukraine | Ukraine, Ministry of Economic Development, Trade and Agriculture <br/>  of Ukraine (MEDTA) and State-owned Enterprise ProZorro | September 2019 -<br/> May 2021 |
+| Assistance with piloting Framework Agreements - ProZorro system Price Quotation | Ukraine | <ul><li>Ministry of Economic Development, Trade and Agriculture of Ukraine (MEDTA) and</li><li>State-owned Enterprise ProZorro</li></ul> | September 2019 / May 2021|
 
 # Background
 In September 2019, The Ukraine Parliament approved Bill “On amendments to the Law of Ukraine “On public procurement” and some other legislative acts of Ukraine regarding refinement of public procurements. Under these changes the government obligated Ukrainian Contracting Authorities (CA) to conduct procurements for below threshold from 50,000 to 200,000 UAH (approximately 1,700 - 6,700 EUR) through requests for quotations. The project represents implementation of a digital procurement process for Contracting Authorities which would cover requirements of the new law. 
