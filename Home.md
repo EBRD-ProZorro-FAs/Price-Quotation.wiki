@@ -23,6 +23,7 @@ The awarding process automatically selects the tender winner based on the most e
 
 # Additional Information
 
- - GitHub repository: https://github.com/EBRD-ProZorro-FAs/Price-Quotation
- - Detailed case study: 
- - Other websites: https://quintagroup.com/services/e-procurement/price-quotation
+ - [GitHub repository](https://github.com/EBRD-ProZorro-FAs/Price-Quotation)
+ - [Detailed case study]()
+ - [Other websites](https://quintagroup.com/services/e-procurement/price-quotation)
+ - [Summary Case Study presentation](https://github.com/EBRD-ProZorro-FAs/Price-Quotation/blob/main/documentation/SUMMARY_CASE_STUDY_Assistance_with_piloting_Framework_Agreements_Price_Quotation%20procedure_Dec2020_C43067rev2.pptx?raw=true)
