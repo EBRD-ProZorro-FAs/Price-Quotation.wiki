@@ -1,1 +1,0 @@
-[Purchasing methodology and business process for Price Quotation](/documentation/functional/Purchasing-methodology-and-business-process-for-Price-Quotation.pdf)
