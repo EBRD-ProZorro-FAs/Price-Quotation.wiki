@@ -1,1 +1,0 @@
-[Summary Case Study: Assistance with piloting Framework Agreements (C43067). Price Quotation procedure](https://github.com/EBRD-ProZorro-FAs/Price-Quotation/blob/main/documentation/SUMMARY_CASE_STUDY_Assistance_with_piloting_Framework_Agreements_Price_Quotation%20procedure_Dec2020_C43067rev2.pptx?raw=true)
