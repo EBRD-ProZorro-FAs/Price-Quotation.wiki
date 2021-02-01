@@ -1,0 +1,2 @@
+* [ProZorro API docs: Price Quotation procedure](https://prozorro-api-docs.readthedocs.io/en/master/tendering/pricequotation)
+* [Price Quotation procedure: Report from development](/documentation/technical/Price-Quotation-procedure-Report-from-development.pdf)
