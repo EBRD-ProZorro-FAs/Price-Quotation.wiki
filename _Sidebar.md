@@ -9,7 +9,7 @@
 
 ### Functional Documentation
 
- - [Purchasing methodology and business process for Price Quotation](/documentation/functional/Purchasing-methodology-and-business-process-for-Price-Quotation.pdf)
+ - [Purchasing methodology and business process for Price Quotation](https://github.com/EBRD-ProZorro-FAs/Price-Quotation/blob/main/documentation/functional/Purchasing-methodology-and-business-process-for-Price-Quotation.pdf)
 
 ### Technical Documentation
 
